@@ -1,0 +1,77 @@
+{
+  "custom_cursors": 2,
+  "last_sch_text_sim_command": "",
+  "tabs": [
+    {
+      "analysis": "DC",
+      "commands": [
+        ".dc V1 0 15 100m",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli",
+        ".probe allp"
+      ],
+      "dottedSecondary": true,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(152, 78, 163)",
+          "cursor2": {
+            "position": 8.999999999999979,
+            "x_format": "3~V",
+            "y_format": "3~A"
+          },
+          "cursorD": {
+            "x_format": "3~V",
+            "y_format": "3~A"
+          },
+          "signal": "I(Q1:b)",
+          "trace_type": 2050
+        },
+        {
+          "color": "rgb(166, 86, 40)",
+          "signal": "I(Q1:e)",
+          "trace_type": 2050
+        },
+        {
+          "color": "rgb(255, 255, 51)",
+          "cursor1": {
+            "position": 5.999999999999985,
+            "x_format": "3~V",
+            "y_format": "3~A"
+          },
+          "cursorD": {
+            "x_format": "3~V",
+            "y_format": "3~A"
+          },
+          "signal": "I(RL1)",
+          "trace_type": 2050
+        },
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(Net-_D1-K_)",
+          "trace_type": 2049
+        },
+        {
+          "color": "rgb(77, 175, 74)",
+          "signal": "V(Net-_Q1-C_)",
+          "trace_type": 2049
+        },
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(Net-_Q1-E_)",
+          "trace_type": 2049
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 7
+}
