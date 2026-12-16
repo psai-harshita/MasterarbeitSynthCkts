@@ -1,0 +1,77 @@
+{
+  "custom_cursors": 4,
+  "last_sch_text_sim_command": ".ac dec 100 10 100k",
+  "tabs": [
+    {
+      "analysis": "AC",
+      "commands": [
+        ".ac dec 100 10 100k",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli",
+        ".probe allp"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(255, 127, 0)",
+          "cursor4": {
+            "position": 2524.754413640433,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "signal": "I(V1) (gain)",
+          "trace_type": 522
+        },
+        {
+          "color": "rgb(255, 255, 51)",
+          "cursor3": {
+            "position": 2524.754413640433,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "signal": "I(V2) (gain)",
+          "trace_type": 522
+        },
+        {
+          "color": "rgb(166, 86, 40)",
+          "cursor2": {
+            "position": 2524.754413640433,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "cursorD": {
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "signal": "I(V3) (gain)",
+          "trace_type": 522
+        },
+        {
+          "color": "rgb(247, 129, 191)",
+          "cursor1": {
+            "position": 396.07812728133496,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "cursorD": {
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "signal": "I(V4) (gain)",
+          "trace_type": 522
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 7
+}
